@@ -34,7 +34,7 @@ Do the same for any items you see in the list that should be linked to an item g
 
 ### Ignore WCIDs (optional)
 
-Enter any WCIDs that don’t seem to belong in this landblock, and you would like to exclude completely. This may include WCIDs for monsters or items that were captured from the landscape but do not belong in the dungeon.
+Enter any WCIDs that do not belong in this landblock, and you would like to exclude completely. This may include WCIDs for monsters or items that were captured from the landscape or that were dropped in the dungeon by players. 
 
 ### Monster Generator WCID
 
