@@ -6,9 +6,7 @@ It works best for standard dungeons (the kind you portal into) rather than hole-
 
 # Requirements
 
-Python 3.7 or later must be installed on the computer. To start the program, run the launcher.
-
-You will also need to download the landblock pcap files. The link is available on Discord. 
+Python 3.7 or later must be installed on the computer. To start the program, run the launcher. You must also download the landblock pcap files. The link is available on Discord.
 
 # Guide
 
