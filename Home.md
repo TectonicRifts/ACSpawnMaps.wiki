@@ -16,7 +16,7 @@ A list of unique WCIDs found in the landblock will be shown.
 
 The problem with pcap landblocks is that if a monster moved even a little, it could have been registered as a different monster. This can result in multiple copies of the same monster around the same spawn point, when there should have only been one.
 
-You can reduce the occurrence of this issue by looking at only WCIDs that have been captured at the same location multiple times. This is where the slider at the top comes in. When set to 1 (the default), only WCIDs that have been seen at the same location more than once will be displayed. This allows for looking at only more reliable data. You could set this even higher but keep in mind some landblocks may have only been captured once. It might be necessary to reduce the slider to 0 to even see anything in those cases.
+You can reduce the occurrence of this issue by looking at only WCIDs that have been captured at the same location multiple times. This is where the slider at the top comes in. When set to 1 (the default), only WCIDs that have been seen at the same location more than once will be displayed. This allows for looking at only more reliable data. You could set this even higher but keep in mind some landblocks may have only been captured once. It might be necessary to reduce the slider to 0 to even see anything in those cases. The program will also calculate the distance between all identical WCIDs and automatically remove one of the pair that are too close together (by default, a distance of less than 2 units). This should remove most duplicates. 
 
 Every time you change the slider, you must reload the landblock to see the results.
 
