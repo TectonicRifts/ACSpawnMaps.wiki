@@ -28,7 +28,7 @@ You can hold shift to select a range of entries at once or hold control to selec
 
 These will be removed from the landblock. This is useful for any monsters or items that don't belong. For example, they may have been captured from the landscape or dropped in the dungeon by players. 
 
-# Common Issues
+## Common Issues
 
 To see the results in game, you must have already made and loaded all of the monsters, items and other objects that you’re including in the landblock. Otherwise, the dungeon will still be empty.
 
