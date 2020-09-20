@@ -16,7 +16,9 @@ A list of unique WCIDs found in the landblock will be shown.
 
 The problem with pcap landblocks is that if a monster moved even a little, it could have been registered as a different monster. This can result in multiple copies of the same monster around the same spawn point, when there should have only been one. The program deals with this by removing monsters with the same WCID that are too close together.
 
-### Optional: Filter the landblock by origin x, y or z (or any combination of these). You can use this to only keep weenies that are within a certain coordinate range. Apply the filter before selecting monsters or items below. Every time you apply the filter you'll lose any selections you made.  
+### Optional: 
+
+Filter the landblock by origin x, y or z (or any combination of these). You can use this to only keep weenies that are within a certain coordinate range. Apply the filter before selecting monsters or items below. Every time you apply the filter you'll lose any selections you made.  
 
 ## 2. Select any monsters and items on the list. 
 
