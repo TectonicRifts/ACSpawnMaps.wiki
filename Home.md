@@ -30,8 +30,8 @@ These will be removed from the landblock. This is useful for any monsters or ite
 
 ## Common Issues
 
-To see the results in game, you must have already made and loaded all of the monsters, items and other objects that you’re including in the landblock. Otherwise, the dungeon will still be empty.
+* To see the results in game, you must have already made and loaded all of the monsters, items and other objects that you’re including in the landblock. Otherwise, the dungeon will still be empty.
 
-The end result may not be perfect and manual adjustments might be needed to finish the dungeon.
+* The end result may not be perfect and manual adjustments might be needed to finish the dungeon.
 
-The program does not support adding multiple generators with different respawn durations. At most it will use one monster and one item generator that were already in the landblock. For example, if a boss has to be on a different respawn timer, then a new monster generator with the appropriate timer has to be added manually.
+* The program does not support adding multiple generators with different respawn durations. At most it will use one monster and one item generator that were already in the landblock. For example, if a boss has to be on a different respawn timer, then a new monster generator with the appropriate timer has to be added manually.
