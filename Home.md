@@ -10,7 +10,7 @@ Python 3.7 or later must be installed on the computer. To start the program, run
 
 # Guide
 
-## 1. Load a landblock file.
+## 1. Load a landblock file
 
 A list of unique WCIDs found in the landblock will be shown.
 
@@ -20,11 +20,11 @@ The problem with pcap landblocks is that if a monster moved even a little, it co
 
 Filter the landblock by origin x, y or z (or any combination of these). You can use this to only keep weenies that are within a certain coordinate range. Apply the filter before selecting monsters or items below. Every time you apply the filter you'll lose any selections you made.  
 
-## 2. Select any monsters and items on the list. 
+## 2. Select any monsters and items on the list
 
 You can hold shift to select a range of entries at once or hold control to select multiple entries. The program will link any selected weenies to the first monster or item generator found in the landblock.
 
-## 3. Select any weenies to ignore.
+## 3. Select any weenies to ignore
 
 These will be removed from the landblock. This is useful for any monsters or items that don't belong. For example, they may have been captured from the landscape or dropped in the dungeon by players. 
 
